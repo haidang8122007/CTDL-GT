@@ -1,0 +1,19 @@
+case,status,source,expected,algorithm,steps,expanded,stored,median_ms,runs,dfs_rounds,moves,verdict
+"chu",INVALID,expected.csv,-2,Kiem tra dau,-2,0,0,,0,0,,PASS
+"hai_loi",SOLVED,expected.csv,6,BFS,6,98,163,0.021993,9,0,DRULDR,PASS
+"hai_loi",SOLVED,expected.csv,6,A* Manhattan,6,6,15,0.005859,9,0,DRULDR,PASS
+"hai_loi",SOLVED,expected.csv,6,DFS cải tiến (IDA*),6,6,7,0.000851,9,1,DRULDR,PASS
+"khac_loi",SOLVED,expected.csv,9,BFS,9,344,572,0.076945,9,0,DLDRUURDD,PASS
+"khac_loi",SOLVED,expected.csv,9,A* Manhattan,9,11,23,0.007661,9,0,RDLLDRURD,PASS
+"khac_loi",SOLVED,expected.csv,9,DFS cải tiến (IDA*),9,13,10,0.001572,9,2,DLDRUURDD,PASS
+"lap0",INVALID,expected.csv,-2,Kiem tra dau,-2,0,0,,0,0,,PASS
+"le",UNSOLVABLE,expected.csv,-1,Kiem tra dau,-1,0,0,,0,0,,PASS
+"ngoai",INVALID,expected.csv,-2,Kiem tra dau,-2,0,0,,0,0,,PASS
+"sau31",SOLVED,expected.csv,31,BFS,31,181438,181440,501.605688,9,0,UULDDRRUULDLDRRUULDLDRRUULLDDRR,PASS
+"sau31",SOLVED,expected.csv,31,A* Manhattan,31,6744,10021,712.159655,9,0,LURDRUULDLDRRUULLDDRRULULDDRURD,PASS
+"sau31",SOLVED,expected.csv,31,DFS cải tiến (IDA*),31,14195,32,6.172529,9,6,UULDDRRUULDLDRRUULDLDRRUULLDDRR,PASS
+"thieu",INVALID,expected.csv,-2,Kiem tra dau,-2,0,0,,0,0,,PASS
+"thua",INVALID,expected.csv,-2,Kiem tra dau,-2,0,0,,0,0,,PASS
+"xung_dot",SOLVED,expected.csv,22,BFS,22,72231,96197,86.157743,9,0,UULDDLUURRDDLULURDLDRR,PASS
+"xung_dot",SOLVED,expected.csv,22,A* Manhattan,22,1119,1758,13.914696,9,0,ULDLUURRDDLULDRRUULDRD,PASS
+"xung_dot",SOLVED,expected.csv,22,DFS cải tiến (IDA*),22,3102,23,0.579780,9,10,UULDDLUURRDDLULURDLDRR,PASS

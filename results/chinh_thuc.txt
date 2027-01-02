@@ -1,0 +1,53 @@
+Dang chay bo test trong data/04_Puzzle ...
+
+Thoi gian trung vi cua 9 lan chay (ms).
+Bang luu la so bang lon nhat trong cau truc chong lap.
+-1: vo nghiem, -2: sai du lieu.
+
+Ma           Mong doi  Thuc te  Thuat toan             Mo rong   Bang luu          ms     Kiem tra
+invalid            -2       -2  Kiem tra dau                 0          0                  PASS
+p00                 0        0  Kiem tra dau                 0          0                  PASS
+p01                 1        1  BFS                          2          5     0.000461     PASS
+p01                 1        1  A* Manhattan                 1          4     0.000781     PASS
+p01                 1        1  DFS cải tiến (IDA*)          1          2     0.000210     PASS
+p02                 2        2  BFS                          3          7     0.000691     PASS
+p02                 2        2  A* Manhattan                 2          5     0.001001     PASS
+p02                 2        2  DFS cải tiến (IDA*)          2          3     0.000230     PASS
+p04                 4        4  BFS                         23         41     0.004356     PASS
+p04                 4        4  A* Manhattan                 4         10     0.002074     PASS
+p04                 4        4  DFS cải tiến (IDA*)          4          5     0.000431     PASS
+p06                 6        6  BFS                         73        126     0.012008     PASS
+p06                 6        6  A* Manhattan                 6         13     0.003044     PASS
+p06                 6        6  DFS cải tiến (IDA*)          6          7     0.000631     PASS
+p08                 8        8  BFS                        154        272     0.033610     PASS
+p08                 8        8  A* Manhattan                 8         16     0.004376     PASS
+p08                 8        8  DFS cải tiến (IDA*)          8          9     0.000802     PASS
+p10                10       10  BFS                        539        917     0.133991     PASS
+p10                10       10  A* Manhattan                10         21     0.009915     PASS
+p10                10       10  DFS cải tiến (IDA*)         10         11     0.001112     PASS
+p12                12       12  BFS                       1489       2388     0.408483     PASS
+p12                12       12  A* Manhattan                12         24     0.041953     PASS
+p12                12       12  DFS cải tiến (IDA*)         12         13     0.001712     PASS
+p14                14       14  BFS                       2876       4771     0.761381     PASS
+p14                14       14  A* Manhattan                14         27     0.014522     PASS
+p14                14       14  DFS cải tiến (IDA*)         15         15     0.002484     PASS
+p16                16       16  BFS                       9138      14620     3.555001     PASS
+p16                16       16  A* Manhattan                75        131     0.100711     PASS
+p16                16       16  DFS cải tiến (IDA*)         31         17     0.005568     PASS
+p18                18       18  BFS                      17402      26931     9.665164     PASS
+p18                18       18  A* Manhattan               124        210     0.233611     PASS
+p18                18       18  DFS cải tiến (IDA*)         51         19     0.008953     PASS
+p20                20       20  BFS                      37809      54802    20.920562     PASS
+p20                20       20  A* Manhattan                91        155     0.144807     PASS
+p20                20       20  DFS cải tiến (IDA*)         55         21     0.010306     PASS
+p22                22       22  BFS                      86784     111023   132.061972     PASS
+p22                22       22  A* Manhattan               278        466     1.238016     PASS
+p22                22       22  DFS cải tiến (IDA*)        244         23     0.042915     PASS
+p24                24       24  BFS                     133213     151686   244.802978     PASS
+p24                24       24  A* Manhattan               553        890     3.692858     PASS
+p24                24       24  DFS cải tiến (IDA*)       1174         25     0.223064     PASS
+sample              2        2  BFS                          6         14     0.001652     PASS
+sample              2        2  A* Manhattan                 2          5     0.001211     PASS
+sample              2        2  DFS cải tiến (IDA*)          2          3     0.000361     PASS
+unsolvable         -1       -1  Kiem tra dau                 0          0                  PASS
+Khop expected.csv: 15/15. Khop README: 2. Tong dat: 17/17

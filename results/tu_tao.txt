@@ -1,0 +1,26 @@
+Dang chay bo test trong data/tu_tao ...
+
+Thoi gian trung vi cua 9 lan chay (ms).
+Bang luu la so bang lon nhat trong cau truc chong lap.
+-1: vo nghiem, -2: sai du lieu.
+
+Ma           Mong doi  Thuc te  Thuat toan             Mo rong   Bang luu          ms     Kiem tra
+chu                -2       -2  Kiem tra dau                 0          0                  PASS
+hai_loi             6        6  BFS                         98        163     0.021993     PASS
+hai_loi             6        6  A* Manhattan                 6         15     0.005859     PASS
+hai_loi             6        6  DFS cải tiến (IDA*)          6          7     0.000851     PASS
+khac_loi            9        9  BFS                        344        572     0.076945     PASS
+khac_loi            9        9  A* Manhattan                11         23     0.007661     PASS
+khac_loi            9        9  DFS cải tiến (IDA*)         13         10     0.001572     PASS
+lap0               -2       -2  Kiem tra dau                 0          0                  PASS
+le                 -1       -1  Kiem tra dau                 0          0                  PASS
+ngoai              -2       -2  Kiem tra dau                 0          0                  PASS
+sau31              31       31  BFS                     181438     181440   501.605688     PASS
+sau31              31       31  A* Manhattan              6744      10021   712.159655     PASS
+sau31              31       31  DFS cải tiến (IDA*)      14195         32     6.172529     PASS
+thieu              -2       -2  Kiem tra dau                 0          0                  PASS
+thua               -2       -2  Kiem tra dau                 0          0                  PASS
+xung_dot           22       22  BFS                      72231      96197    86.157743     PASS
+xung_dot           22       22  A* Manhattan              1119       1758    13.914696     PASS
+xung_dot           22       22  DFS cải tiến (IDA*)       3102         23     0.579780     PASS
+Khop expected.csv: 10/10. Khop README: 0. Tong dat: 10/10
