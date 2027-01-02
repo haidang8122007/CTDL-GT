@@ -1,0 +1,40 @@
+
+Trang thai ban dau:
+1 2 3 
+4 5 6 
+0 7 8 
+So nghich the: 0
+
+Tim thay loi giai!
+So buoc di chuyen toi thieu: 2
+U = Len, D = Xuong, L = Trai, R = Phai (huong cua so 0)
+
+Thuat toan             Buoc   Mo rong   Bang luu     Thoi gian(ms)    Huong
+BFS                       2         6         14          0.011117    RR
+A* Manhattan              2         2          5          0.006009    RR
+DFS cải tiến (IDA*)       2         2          3          0.001292    RR
+DFS cải tiến (IDA*) thu 1 nguong. Bang luu = so bang toi da trong cau truc chong lap.
+Da kiem tra ca 3 chuoi: tung buoc hop le, cung den dich va cung so buoc.
+
+BFS: RR
+
+Buoc 0/2
+1 2 3 
+4 5 6 
+0 7 8 
+
+Buoc 1/2   R
+1 2 3 
+4 5 6 
+7 0 8 
+
+Buoc 2/2   R   DICH
+1 2 3 
+4 5 6 
+7 8 0 
+
+A* Manhattan: RR
+Cac bang trung gian giong BFS o tren.
+
+DFS cải tiến (IDA*): RR
+Cac bang trung gian giong BFS o tren.

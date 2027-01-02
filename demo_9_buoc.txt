@@ -1,0 +1,125 @@
+
+Trang thai ban dau:
+1 0 2 
+8 5 3 
+4 7 6 
+So nghich the: 8
+
+Tim thay loi giai!
+So buoc di chuyen toi thieu: 9
+U = Len, D = Xuong, L = Trai, R = Phai (huong cua so 0)
+
+Thuat toan             Buoc   Mo rong   Bang luu     Thoi gian(ms)    Huong
+BFS                       9       344        572          0.252929    DLDRUURDD
+A* Manhattan              9        11         23          0.013661    RDLLDRURD
+DFS cải tiến (IDA*)       9        13         10          0.002954    DLDRUURDD
+DFS cải tiến (IDA*) thu 2 nguong. Bang luu = so bang toi da trong cau truc chong lap.
+Co cac chuoi huong khac nhau.
+Da kiem tra ca 3 chuoi: tung buoc hop le, cung den dich va cung so buoc.
+
+BFS: DLDRUURDD
+
+Buoc 0/9
+1 0 2 
+8 5 3 
+4 7 6 
+
+Buoc 1/9   D
+1 5 2 
+8 0 3 
+4 7 6 
+
+Buoc 2/9   L
+1 5 2 
+0 8 3 
+4 7 6 
+
+Buoc 3/9   D
+1 5 2 
+4 8 3 
+0 7 6 
+
+Buoc 4/9   R
+1 5 2 
+4 8 3 
+7 0 6 
+
+Buoc 5/9   U
+1 5 2 
+4 0 3 
+7 8 6 
+
+Buoc 6/9   U
+1 0 2 
+4 5 3 
+7 8 6 
+
+Buoc 7/9   R
+1 2 0 
+4 5 3 
+7 8 6 
+
+Buoc 8/9   D
+1 2 3 
+4 5 0 
+7 8 6 
+
+Buoc 9/9   D   DICH
+1 2 3 
+4 5 6 
+7 8 0 
+
+A* Manhattan: RDLLDRURD
+
+Buoc 0/9
+1 0 2 
+8 5 3 
+4 7 6 
+
+Buoc 1/9   R
+1 2 0 
+8 5 3 
+4 7 6 
+
+Buoc 2/9   D
+1 2 3 
+8 5 0 
+4 7 6 
+
+Buoc 3/9   L
+1 2 3 
+8 0 5 
+4 7 6 
+
+Buoc 4/9   L
+1 2 3 
+0 8 5 
+4 7 6 
+
+Buoc 5/9   D
+1 2 3 
+4 8 5 
+0 7 6 
+
+Buoc 6/9   R
+1 2 3 
+4 8 5 
+7 0 6 
+
+Buoc 7/9   U
+1 2 3 
+4 0 5 
+7 8 6 
+
+Buoc 8/9   R
+1 2 3 
+4 5 0 
+7 8 6 
+
+Buoc 9/9   D   DICH
+1 2 3 
+4 5 6 
+7 8 0 
+
+DFS cải tiến (IDA*): DLDRUURDD
+Cac bang trung gian giong BFS o tren.

@@ -1,0 +1,17 @@
+PASS  27 lua chon khop voi tep goc va dap an.
+PASS  Nhap lieu, phan loai, RR, phat lai va hai loi giai 9 buoc.
+DFS cải tiến (IDA*)   data/04_Puzzle/p24.txt
+      Nguong 18 | Mo rong 2 | Luu nhieu nhat 3
+      Nguong 20 | Mo rong 59 | Luu nhieu nhat 16
+      Nguong 22 | Mo rong 344 | Luu nhieu nhat 20
+      Nguong 24 | Mo rong 769 | Luu nhieu nhat 25
+PASS  4 luot, 1174 lan mo rong.
+DFS cải tiến (IDA*)   data/tu_tao/khac_loi.txt
+      Nguong 7 | Mo rong 4 | Luu nhieu nhat 5
+      Nguong 9 | Mo rong 9 | Luu nhieu nhat 10
+PASS  2 luot, 13 lan mo rong.
+PASS  181440 bang giai duoc, 483840 canh co huong.
+PASS  So sanh DFS cải tiến (IDA*) voi khoang cach chinh xac tren 1040 bang lay mau.
+PASS  Kiem tra nghich the tren 362880 hoan vi.
+PASS  BFS, A* va DFS cải tiến (IDA*) tren 32 bang dai dien tu 0 den 31 buoc.
+PASS  Hai tep expected.csv khop kiem chung doc lap.
